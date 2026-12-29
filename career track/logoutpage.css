@@ -1,0 +1,76 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6fb;
+}
+
+.logout-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logout-card {
+    background: white;
+    width: 450px;
+    padding: 45px 30px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+}
+
+.logout-card h1 {
+    color: #2563eb;
+    margin-bottom: 25px;
+    font-size: 32px;
+}
+
+.success-icon {
+    background: #dcfce7;
+    color: green;
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    font-size: 45px;
+    margin: auto auto 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logout-card h2 {
+    color: #172554;
+    margin-bottom: 15px;
+}
+
+.logout-card p {
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.logout-card a {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 13px 35px;
+    text-decoration: none;
+    border-radius: 7px;
+    margin-top: 15px;
+}
+
+.logout-card a:hover {
+    background: #172554;
+}
+
+.logout-card footer {
+    margin-top: 30px;
+    color: #999;
+    font-size: 12px;
+}
